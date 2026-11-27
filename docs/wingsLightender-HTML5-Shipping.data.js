@@ -18,8 +18,8 @@ Module.expectedDataFileDownloads++;
     } else {
       throw 'using preloaded data can only be done on a web page or in a web worker';
     }
-    var PACKAGE_NAME = 'E:/EpicGames/UE_4.23/MhLightender/Binaries/HTML5/MhLightender-HTML5-Shipping.data';
-    var REMOTE_PACKAGE_BASE = 'MhLightender-HTML5-Shipping.data';
+    var PACKAGE_NAME = 'E:/EpicGames/UE_4.23/wingsLightender/Binaries/HTML5/wingsLightender-HTML5-Shipping.data';
+    var REMOTE_PACKAGE_BASE = 'wingsLightender-HTML5-Shipping.data';
     if (typeof Module['locateFilePackage'] === 'function' && !Module['locateFile']) {
       Module['locateFile'] = Module['locateFilePackage'];
       err('warning: you defined Module.locateFilePackage, that has been renamed to Module.locateFile (using your locateFilePackage for now)');
@@ -98,9 +98,9 @@ Module.expectedDataFileDownloads++;
     function assert(check, msg) {
       if (!check) throw msg + new Error().stack;
     }
-Module['FS_createPath']('/', 'MhLightender', true, true);
-Module['FS_createPath']('/MhLightender', 'Content', true, true);
-Module['FS_createPath']('/MhLightender/Content', 'Paks', true, true);
+Module['FS_createPath']('/', 'wingsLightender', true, true);
+Module['FS_createPath']('/wingsLightender', 'Content', true, true);
+Module['FS_createPath']('/wingsLightender/Content', 'Paks', true, true);
 
     function DataRequest(start, end, audio) {
       this.start = start;
@@ -149,10 +149,10 @@ Module['FS_createPath']('/MhLightender/Content', 'Paks', true, true);
           for (var i = 0; i < files.length; ++i) {
             DataRequest.prototype.requests[files[i].filename].onload();
           }
-              Module['removeRunDependency']('datafile_E:/EpicGames/UE_4.23/MhLightender/Binaries/HTML5/MhLightender-HTML5-Shipping.data');
+              Module['removeRunDependency']('datafile_E:/EpicGames/UE_4.23/wingsLightender/Binaries/HTML5/wingsLightender-HTML5-Shipping.data');
 
     };
-    Module['addRunDependency']('datafile_E:/EpicGames/UE_4.23/MhLightender/Binaries/HTML5/MhLightender-HTML5-Shipping.data');
+    Module['addRunDependency']('datafile_E:/EpicGames/UE_4.23/wingsLightender/Binaries/HTML5/wingsLightender-HTML5-Shipping.data');
   
     if (!Module.preloadResults) Module.preloadResults = {};
   
@@ -173,6 +173,6 @@ Module['FS_createPath']('/MhLightender/Content', 'Paks', true, true);
   }
 
  }
- loadPackage({"files": [{"start": 0, "audio": 0, "end": 53, "filename": "/Manifest_NonUFSFiles_HTML5.txt"}, {"start": 53, "audio": 0, "end": 97, "filename": "/UE4CommandLine.txt"}, {"start": 97, "audio": 0, "end": 114880458, "filename": "/MhLightender/Content/Paks/MhLightender-HTML5.pak"}], "remote_package_size": 114880458, "package_uuid": "8f7e3443-4a97-4c8a-827f-081fd987e18e"});
+ loadPackage({"files": [{"start": 0, "audio": 0, "end": 53, "filename": "/Manifest_NonUFSFiles_HTML5.txt"}, {"start": 53, "audio": 0, "end": 103, "filename": "/UE4CommandLine.txt"}, {"start": 103, "audio": 0, "end": 40887522, "filename": "/wingsLightender/Content/Paks/wingsLightender-HTML5.pak"}], "remote_package_size": 40887522, "package_uuid": "f55f6161-a773-4df4-8204-02e03001f92e"});
 
 })();

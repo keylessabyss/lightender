@@ -1,9 +1,0 @@
-{
-  "format": "AbyssalExperimentalGamePackage",
-  "formatVersion": 1,
-  "projectId": "Project.AbyssalKeyLightender",
-  "title": "Lightender",
-  "mode": "embedded-html5",
-  "entry": "pack-external/index.html",
-  "experimental": true
-}

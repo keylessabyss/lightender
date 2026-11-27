@@ -9,11 +9,11 @@
     'use strict';
 
     var MANIFEST_URL = 'lightender-manifest.json';
-    var INSTALL_DB = 'LightenderDistribution';
+    var INSTALL_DB = 'WingsLightenderDistribution';
     var INSTALL_DB_VERSION = 1;
     var INSTALL_STORE = 'installations';
-    var CACHE_PREFIX = 'lightender-build-';
-    var RUNTIME_SCRIPT = 'MhLightender-HTML5-Shipping.UE4.js';
+    var CACHE_PREFIX = 'wings-lightender-build-';
+    var RUNTIME_SCRIPT = 'wingsLightender-HTML5-Shipping.UE4.js';
 
     var state = {
         manifest: null,
@@ -63,7 +63,7 @@
             // retry button only after a failed hosted install; local launches
             // retain the manual install option.
             install.hidden = hosted ? !state.lastError : installed;
-            install.textContent = state.lastError ? 'Retry Install' : 'Install Lightender';
+            install.textContent = state.lastError ? 'Retry Install' : 'Install Wings Lightender';
             install.disabled = disabled;
         }
         if (play) {
@@ -228,6 +228,9 @@
                 request.onsuccess = function () { resolve(request.result || null); };
                 request.onerror = function () { reject(request.error); };
             });
+        }).catch(function () {
+            try { return JSON.parse(localStorage.getItem(INSTALL_DB + ':active') || 'null'); }
+            catch (error) { return null; }
         });
     }
 
@@ -239,6 +242,9 @@
                 request.onsuccess = function () { resolve(record); };
                 request.onerror = function () { reject(request.error); };
             });
+        }).catch(function () {
+            try { localStorage.setItem(INSTALL_DB + ':active', JSON.stringify(record)); } catch (error) {}
+            return record;
         });
     }
 
@@ -250,6 +256,8 @@
                 request.onsuccess = function () { resolve(); };
                 request.onerror = function () { reject(request.error); };
             });
+        }).catch(function () {
+            try { localStorage.removeItem(INSTALL_DB + ':active'); } catch (error) {}
         });
     }
 
@@ -451,7 +459,7 @@
         state.busy = true;
         setButtons();
         setProgress(0, 'Preparing installation…');
-        setStatus(force ? 'Updating Lightender…' : 'Installing Lightender…');
+        setStatus(force ? 'Updating Wings Lightender…' : 'Installing Wings Lightender…');
 
         var cacheName = CACHE_PREFIX + state.manifest.buildId;
         caches.open(cacheName).then(function (cache) {
@@ -485,7 +493,7 @@
             state.busy = false;
             tellWorkerWhichBuildIsActive();
             setProgress(null, '');
-            setStatus('Lightender is installed (' + bytes(record.bytes) + ').', 'success');
+            setStatus('Wings Lightender is installed (' + bytes(record.bytes) + ').', 'success');
             setButtons();
             if (activateWorker()) {
                 if (state.autoLaunch) {
@@ -499,22 +507,22 @@
             setProgress(null, '');
             setStatus('Installation failed: ' + (error && error.message ? error.message : error), 'error');
             setButtons();
-            console.error('Lightender installation failed:', error);
+            console.error('Wings Lightender installation failed:', error);
         });
     }
 
     function loadRuntime() {
         if (state.runtimeLoaded) return;
-        if (!state.installation) return setStatus('Preparing Lightender for play…', 'success');
+        if (!state.installation) return setStatus('Preparing Wings Lightender for play…', 'success');
         if (!activateWorker()) return;
         state.runtimeLoaded = true;
-        setStatus('Launching Lightender…');
+        setStatus('Launching Wings Lightender…');
         var script = document.createElement('script');
         script.src = RUNTIME_SCRIPT;
         script.async = false;
         script.onload = function () {
             setAutoLaunchPending(false);
-            setStatus('Lightender is ready.', 'success');
+            setStatus('Wings Lightender is ready.', 'success');
             var panel = element('distribution_panel');
             if (panel) panel.classList.add('runtime-started');
             showMobileFullscreenPrompt();
@@ -529,7 +537,7 @@
     function playLightender() {
         if (state.busy) return;
         if (!state.manifest) {
-            setStatus('Preparing the Lightender distribution…', 'success');
+            setStatus('Preparing the Wings Lightender distribution…', 'success');
             return;
         }
 
@@ -545,15 +553,15 @@
 
     function uninstall() {
         if (state.busy || !state.installation) return;
-        if (!window.confirm('Remove the Lightender distribution cache? Your UE4 SaveGame data will not be touched.')) return;
+        if (!window.confirm('Remove the Wings Lightender distribution cache? Your UE4 SaveGame data will not be touched.')) return;
         state.busy = true;
         setButtons();
-        setStatus('Removing the Lightender distribution cache…');
+        setStatus('Removing the Wings Lightender distribution cache…');
         var cacheName = state.installation.cacheName;
         caches.delete(cacheName).then(deleteInstallationRecord).then(function () {
             state.installation = null;
             state.busy = false;
-            setStatus('Lightender was uninstalled. UE4 SaveGame data was preserved.', 'success');
+            setStatus('Wings Lightender was uninstalled. UE4 SaveGame data was preserved.', 'success');
             setButtons();
         }).catch(function (error) {
             state.busy = false;
@@ -579,7 +587,7 @@
         if (uninstallButton) uninstallButton.addEventListener('click', uninstall);
 
         fetch(MANIFEST_URL + '?lightender_manifest=' + Date.now(), { cache: 'no-store' }).then(function (response) {
-            if (!response.ok) throw new Error('Could not load the Lightender manifest.');
+            if (!response.ok) throw new Error('Could not load the Wings Lightender manifest.');
             return response.json();
         }).then(function (manifest) {
             state.manifest = manifest;
@@ -597,15 +605,15 @@
             var wantsPlay = state.requestedAction !== 'install' || pendingLaunch;
             if (current) {
                 state.lastError = false;
-                setStatus('Lightender is installed and ready to play.', 'success');
+                setStatus('Wings Lightender is installed and ready to play.', 'success');
                 if (wantsPlay) loadRuntime();
             } else {
-                setStatus(state.installation ? 'A new Lightender build is ready. Downloading the update…' : 'Downloading Lightender…', 'success');
+                setStatus(state.installation ? 'A new Wings Lightender build is ready. Downloading the update…' : 'Downloading Wings Lightender…', 'success');
                 install(!!state.installation, wantsPlay);
             }
         }).catch(function (error) {
             setStatus('Distribution setup failed: ' + (error && error.message ? error.message : error), 'error');
-            console.error('Lightender distribution setup failed:', error);
+            console.error('Wings Lightender distribution setup failed:', error);
         });
     }
 
