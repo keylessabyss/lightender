@@ -3,12 +3,12 @@
   "version": 1,
   "buildId": "shipping-66f1f36cfe42-chunked-12-runtime-0412ccd44081",
   "package": "wingsLightender-HTML5-Shipping",
-  "totalBytes": 96676498,
+  "totalBytes": 96676497,
   "files": [
     {
       "path": "index.html",
-      "size": 5141,
-      "sha256": "f209c338acf2e1f12dbe898b3286ee1a5658acbed2ba9f8a3ef706856721748c"
+      "size": 5140,
+      "sha256": "beb3b9c2dde8d53b9514f88b1481724b5308454c1029943671b0082ba1788765"
     },
     {
       "path": "wingsLightender-HTML5-Shipping.css",
