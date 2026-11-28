@@ -102,6 +102,31 @@
 
 <div class="texthalf text-normal jumbotron" id="logwindow" style="display:none"></div>
 
+<script>
+(function () {
+    var canvas = document.getElementById('canvas');
+    if (!canvas) return;
+    canvas.addEventListener('mousedown', function (event) {
+        if (event.button !== 2) return;
+        event.preventDefault();
+        if (document.pointerLockElement === canvas) {
+            document.exitPointerLock();
+            return;
+        }
+        if (typeof canvas.requestPointerLock !== 'function') return;
+        try {
+            var request = canvas.requestPointerLock();
+            if (request && typeof request.catch === 'function') {
+                request.catch(function (error) {
+                    console.warn('Lightender could not enter pointer lock:', error);
+                });
+            }
+        } catch (error) {
+            console.warn('Lightender could not enter pointer lock:', error);
+        }
+    }, true);
+})();
+</script>
 <script src="LightenderDomShim.js"></script>
 <script src="lightender-distribution.js"></script>
 </body>
