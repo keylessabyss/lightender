@@ -1,9 +1,9 @@
 {
   "schema": "keyless-abyss.lightender-distribution/v1",
   "version": 1,
-  "buildId": "shipping-66f1f36cfe42-chunked-12-runtime-5027fdbdb200",
+  "buildId": "shipping-4d014d40a85f-chunked-12-runtime-5c69e1f0f509",
   "package": "wingsLightender-HTML5-Shipping",
-  "totalBytes": 96724301,
+  "totalBytes": 98063791,
   "files": [
     {
       "path": "index.html",
@@ -33,22 +33,22 @@
     {
       "path": "wingsLightender-HTML5-Shipping.UE4.js",
       "size": 56507,
-      "sha256": "85d03d50533d441c28478f6f70d2936530cbf711bd6b3528a425ef7947a0e0df"
+      "sha256": "f027b8e152640b404a141fdcb94874d48cc6ce9fa504c28a25c95f67126d7f02"
     },
     {
       "path": "wingsLightender-HTML5-Shipping.js",
-      "size": 419242,
-      "sha256": "5d7c7df37101e581fb364fddb1d8c93b1c38acdd69e3c1f55dc38cc7f9c56b20"
+      "size": 419351,
+      "sha256": "c5ea29c85f9fd890e6d109dd728afa40b2f5a43f0285b69c8f92fe424afa10c9"
     },
     {
       "path": "wingsLightender-HTML5-Shipping.data.js",
       "size": 7045,
-      "sha256": "55fd55a75e671476fc06c8b70f574ec49e73566e360c0c002e6bf4dab492a6bd"
+      "sha256": "0be7625e599435e47b79ddb3569dd7632db935e56a16b80c361552a1597acff8"
     },
     {
       "path": "wingsLightender-HTML5-Shipping.wasm",
-      "size": 55248658,
-      "sha256": "c907d67a54d8c8baca2cf454e637c80a0fa1f44db5660c9f1b5101d3702433f8"
+      "size": 55317882,
+      "sha256": "b04e279e74d022bf23e368f2c55534ae1dad1f29000a59d8c67bb4e7026af8ff"
     },
     {
       "path": "Utility.js",
@@ -58,74 +58,74 @@
     {
       "path": "chunks/lightender-chunks.json",
       "size": 3804,
-      "sha256": "9e862c07f33adff6dc0c91e64f95066b19040d0eeeb75c65959b5a9343195306"
+      "sha256": "6bc32ed62ffdbbc66ce403e155fb3f15bd555935b8fb229dfc1c00b8947f3bb4"
     },
     {
       "path": "chunks/wingsLightender-HTML5-Shipping.data.part.0000",
-      "size": 3407435,
-      "sha256": "433ecdd899232b4a8e5487fed8db5010b4e1a7c18dfcbad7eabd7fde6ef5d478"
+      "size": 3513281,
+      "sha256": "e5c7a54a357ad2f0e05d757b30117412b3e8322c145401c1618241dc9651ce60"
     },
     {
       "path": "chunks/wingsLightender-HTML5-Shipping.data.part.0001",
-      "size": 3407434,
-      "sha256": "f5798ec0421d66a756c7f1c0e24eff740e98dd858f3fd2bec14660bd81a77ca8"
+      "size": 3513281,
+      "sha256": "c9bf05a61cddc83a718e5b7f818813e55db6aa919d60af5d1dd588b4b2473c30"
     },
     {
       "path": "chunks/wingsLightender-HTML5-Shipping.data.part.0002",
-      "size": 3407434,
-      "sha256": "1ea544c21bf0f6daba7da9a39479d86a833cf68581c03c4d3420f216460f6b9c"
+      "size": 3513281,
+      "sha256": "c1f09b5aeb27327e301587c1b3dac724c20c3b8b3dedbb6c2b1146472a598209"
     },
     {
       "path": "chunks/wingsLightender-HTML5-Shipping.data.part.0003",
-      "size": 3407434,
-      "sha256": "aeab7b22fd536d376a70184c58fba927f346894e3826888d8659b2a4d291d0dc"
+      "size": 3513281,
+      "sha256": "b357c1a8711155a24dd42cc4479bd512d777137d592f58b420a41572ba42d3b5"
     },
     {
       "path": "chunks/wingsLightender-HTML5-Shipping.data.part.0004",
-      "size": 3407434,
-      "sha256": "7c3d24b0e966af141c1c8054ac25ce4b11e9228037a130dad008d7757cff0c2a"
+      "size": 3513281,
+      "sha256": "0a292981590a4fc79e53f516df37afd632dea9826bf613e23b93c13e5bff408e"
     },
     {
       "path": "chunks/wingsLightender-HTML5-Shipping.data.part.0005",
-      "size": 3407434,
-      "sha256": "1596b64e80c985186745cd56dc98d61643d5c7873db8366f9844a4d18a549440"
+      "size": 3513281,
+      "sha256": "ee49256b6b86387ab3d28bcec625e6983f134d968b6f04fd52b7812ab54af1d1"
     },
     {
       "path": "chunks/wingsLightender-HTML5-Shipping.data.part.0006",
-      "size": 3407434,
-      "sha256": "31a74c160f221af5274051ee85ee827a64322f81b6ce41daca8ffaf5aaa49c09"
+      "size": 3513280,
+      "sha256": "73c82ec70994c191f96edf423bcb37afda56b963fdf6cd4606ac96e52ef08c21"
     },
     {
       "path": "chunks/wingsLightender-HTML5-Shipping.data.part.0007",
-      "size": 3407434,
-      "sha256": "041ff694124079c5569d43d87855bbfaa591da0f6cade8b51540a2f8459c4d9e"
+      "size": 3513280,
+      "sha256": "9537a6851eb98c28b388827cf4ca13e754cfd230b2131cadf14f95d2068b4163"
     },
     {
       "path": "chunks/wingsLightender-HTML5-Shipping.data.part.0008",
-      "size": 3407434,
-      "sha256": "f066b1e5b56d7c5bb0b75638c55913c0b0d60f3bc7b85aae9f6d637ff7e80bd5"
+      "size": 3513280,
+      "sha256": "b0c3c2523fe8b220c0e0249eab2d19231b75fda84f8e59b453604efd753f5b9e"
     },
     {
       "path": "chunks/wingsLightender-HTML5-Shipping.data.part.0009",
-      "size": 3407434,
-      "sha256": "6b6f30eb10f82b9694344c22d0599542103731ea5a929c770e4d6394f9fa5dae"
+      "size": 3513280,
+      "sha256": "7f8cf8c19b08aac1b48805503bb511bafe547b4a5056bad79dbec723c0e3289d"
     },
     {
       "path": "chunks/wingsLightender-HTML5-Shipping.data.part.0010",
-      "size": 3407434,
-      "sha256": "6f7cca7bebe502cda21a28bc43f04793984fcf970f7ab48f3fcd8ce9a27b2e0e"
+      "size": 3513280,
+      "sha256": "003320fd419a2c1cde6318d8d12cbddec25409589e3f7b163893610689fd35cd"
     },
     {
       "path": "chunks/wingsLightender-HTML5-Shipping.data.part.0011",
-      "size": 3407434,
-      "sha256": "3d9c125a7095b64c3163b8c33c00f9c23a77b6b45341259b461e3909e19c4c03"
+      "size": 3513280,
+      "sha256": "425eb48f3c65e1e1fb5813cd70472f0e1073a1f8f024e25bb0838614d5d14c5a"
     }
   ],
   "packageDelivery": {
     "type": "chunked",
     "path": "wingsLightender-HTML5-Shipping.data",
     "manifest": "chunks/lightender-chunks.json",
-    "sourceBytes": 40889209,
-    "sourceSha256": "66f1f36cfe42f006a99b8bebc900bd7c02cd6eb4120d7cdc6b25f7b296c0c73f"
+    "sourceBytes": 42159366,
+    "sourceSha256": "4d014d40a85f573393e7410fbfc17c34a97035efcd9375890909a21997c26617"
   }
 }
