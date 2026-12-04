@@ -127,7 +127,35 @@
     }, true);
 })();
 </script>
-<script src="LightenderDomShim.js"></script>
+<script>
+(function () {
+    var panel = document.getElementById('distribution_panel');
+    var canvas = document.getElementById('canvas');
+    if (!panel || !canvas) return;
+    var runtimeReadySent = false;
+
+    function focusRuntimeCanvas() {
+        if (!panel.classList.contains('runtime-started') || canvas.getClientRects().length === 0) return;
+        try {
+            canvas.focus({ preventScroll: true });
+        } catch (error) {
+            canvas.focus();
+        }
+        if (!runtimeReadySent) {
+            runtimeReadySent = true;
+            window.parent.postMessage({
+                channel: 'abyssal.lightender.input',
+                type: 'runtime-ready',
+                version: 1
+            }, window.location.origin);
+        }
+    }
+
+    var observer = new MutationObserver(focusRuntimeCanvas);
+    observer.observe(panel, { attributes: true, attributeFilter: ['class'] });
+    focusRuntimeCanvas();
+})();
+</script><script src="LightenderDomShim.js"></script>
 <script src="lightender-distribution.js"></script>
 </body>
 </html>
