@@ -1,9 +1,9 @@
 {
   "schema": "keyless-abyss.lightender-distribution/v1",
   "version": 1,
-  "buildId": "shipping-7582ae89376e-chunked-12-runtime-9aaaf1fdf8a3",
+  "buildId": "shipping-7582ae89376e-chunked-12-runtime-0f0188bcf0d8",
   "package": "wingsLightender-HTML5-Shipping",
-  "totalBytes": 99326927,
+  "totalBytes": 99343372,
   "files": [
     {
       "path": "index.html",
@@ -33,22 +33,22 @@
     {
       "path": "wingsLightender-HTML5-Shipping.UE4.js",
       "size": 56507,
-      "sha256": "878dd3613b00fd7c8aa609162d39c3ce8a74a2398a62ecd9c50da4beed410b78"
+      "sha256": "a3bf8469af73f22306a8b617e4ec5431f478c14f57f6b5034098e1322079c7d4"
     },
     {
       "path": "wingsLightender-HTML5-Shipping.js",
       "size": 419351,
-      "sha256": "a90710e9cc14708bbfea55abd2406618a080f9fb3e648258271fd0deab20cd9c"
+      "sha256": "eeb652a36e00014d9a3f94dd9e8614f5a7d26b457e3cd347bad3daa1674002a6"
     },
     {
       "path": "wingsLightender-HTML5-Shipping.data.js",
       "size": 7045,
-      "sha256": "b899aad53bd65b244b14ed06b8ba1982cd21a6abccf7f4a67766703d3097cf27"
+      "sha256": "e9319bd9cc05afae9b89336c92ce2de432ea70c63087631805fc42da77e96c7b"
     },
     {
       "path": "wingsLightender-HTML5-Shipping.wasm",
-      "size": 55323398,
-      "sha256": "ae914c418325447f5e79355fe85267966d6a0ea4cfac7644196244b553f2e7ac"
+      "size": 55339843,
+      "sha256": "d9f270435f7895833e19dd77003f62f18ca7c81fcd0b46dd1c3c726f7c371da5"
     },
     {
       "path": "Utility.js",
