@@ -1,7 +1,7 @@
 {
   "schema": "keyless-abyss.lightender-distribution/v1",
   "version": 1,
-  "buildId": "shipping-1a33268ff704-chunked-12-runtime-1dec715a202a",
+  "buildId": "shipping-1a33268ff704-chunked-12-runtime-6a8aeb84a12c",
   "package": "wingsLightender-HTML5-Shipping",
   "totalBytes": 99303026,
   "files": [
@@ -33,7 +33,7 @@
     {
       "path": "wingsLightender-HTML5-Shipping.UE4.js",
       "size": 56507,
-      "sha256": "0e3604d08b465c050638538af8b777ec6ab2e8926f3115f4c61724462d9bb8f3"
+      "sha256": "67a122a41861d676d41c06ba3e89ed68695aed97b03077265a9e3a59c186f541"
     },
     {
       "path": "wingsLightender-HTML5-Shipping.js",
@@ -43,7 +43,7 @@
     {
       "path": "wingsLightender-HTML5-Shipping.data.js",
       "size": 7045,
-      "sha256": "fcad45bf21b1a00d9b2dccd7db62eb54676f28be54eccdcafce168f7ea277c98"
+      "sha256": "56b69c5ea55f82c59268f52e8322ac2753e801607066ea0924e7bd5cd38256c8"
     },
     {
       "path": "wingsLightender-HTML5-Shipping.wasm",

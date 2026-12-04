@@ -4,13 +4,29 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Embedded HTML5 Game</title>
-  <style>html,body { width:100%; height:100%; margin:0; background:#000; overflow:hidden; }</style>
-  <script type="module" crossorigin src="../assets/index-BW8X1B3A.js"></script>
-  <link rel="stylesheet" crossorigin href="../assets/index-JEKDHHFQ.css">
+  <script>
+    if (new URLSearchParams(location.search).get("embedded") === "1") {
+      document.documentElement.dataset.shellMode = "embedded";
+    }
+  </script>
+  <style>
+    html,body { width:100%; height:100%; margin:0; background:#000; overflow:hidden; }
+    html[data-shell-mode="embedded"] #shellHeader { display:none; }
+  </style>
+  <script type="module" crossorigin src="../assets/index-Cl6DJwyU.js"></script>
+  <link rel="stylesheet" crossorigin href="../assets/index-C2wbXtX-.css">
 </head>
 <body>
   <main class="external-html5-game" id="externalGame">
-    <header class="external-html5-game-header"><span>HTML5 Game</span><button type="button" id="lobbyButton">Lobby</button></header>
+    <header class="external-html5-game-header" id="shellHeader">
+      <span>HTML5 Game</span>
+      <div class="external-html5-game-actions">
+        <button type="button" id="lobbyButton">Lobby</button>
+        <button type="button" id="fullscreenButton">Fullscreen</button>
+        <button type="button" id="stopButton">Stop</button>
+      </div>
+      <span id="shellStatus" role="status" aria-live="polite"></span>
+    </header>
     <iframe title="HTML5 Game" src="../embedded-game/index.html" allow="autoplay; fullscreen; gamepad; pointer-lock"></iframe>
   </main>
 </body>
