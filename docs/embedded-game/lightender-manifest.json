@@ -1,7 +1,7 @@
 {
   "schema": "keyless-abyss.lightender-distribution/v1",
   "version": 1,
-  "buildId": "shipping-e2d274af9259-chunked-12-runtime-86ae691af5f6",
+  "buildId": "shipping-08e861dde82d-chunked-12-runtime-8423d7a3983b",
   "package": "wingsLightender-HTML5-Shipping",
   "totalBytes": 100555448,
   "files": [
@@ -33,7 +33,7 @@
     {
       "path": "wingsLightender-HTML5-Shipping.UE4.js",
       "size": 56507,
-      "sha256": "ef492a30c88719f3c82777a7e9e23fcc8e101300bd2a6dec54a28f43920d843a"
+      "sha256": "22c45ae21ef45e159f30c38339ac888e0820ffe11e4b3d8ef0764c0a4f256724"
     },
     {
       "path": "wingsLightender-HTML5-Shipping.js",
@@ -43,7 +43,7 @@
     {
       "path": "wingsLightender-HTML5-Shipping.data.js",
       "size": 7045,
-      "sha256": "e7fd91817f929a76c01ce6fef32497467c4c02fa94c97f593580a45dfcc28f07"
+      "sha256": "01a07da1e2a736dd1f87e1923206d743d1a0236d48fa50d52afb78663a3cc784"
     },
     {
       "path": "wingsLightender-HTML5-Shipping.wasm",
@@ -58,12 +58,12 @@
     {
       "path": "chunks/lightender-chunks.json",
       "size": 3804,
-      "sha256": "81159bf63bc79cf5674088534f4d21ec68c2c631c2dd03a83fe85cc7314831da"
+      "sha256": "2fb89c7af5e9ea34783afcbe81e52999789d1f5b4d768fba116aed6a276c3202"
     },
     {
       "path": "chunks/wingsLightender-HTML5-Shipping.data.part.0000",
       "size": 3711481,
-      "sha256": "d2f73ccab7d14065c37e62e4003f0c923aafc1bb3c3841eed5939ef1cab2d389"
+      "sha256": "f8c87ee0dfe5cb1acef854bb2868a4930df26753e48e200c4e773965630c633e"
     },
     {
       "path": "chunks/wingsLightender-HTML5-Shipping.data.part.0001",
@@ -103,7 +103,7 @@
     {
       "path": "chunks/wingsLightender-HTML5-Shipping.data.part.0008",
       "size": 3711480,
-      "sha256": "b3570cef3dfbf62bd7ba8e40522ae86c53743e89354cdef771717e37a9844a01"
+      "sha256": "70095a673b798014b146af34837714a7d1a0d7160a73f33535009b48e4301005"
     },
     {
       "path": "chunks/wingsLightender-HTML5-Shipping.data.part.0009",
@@ -118,7 +118,7 @@
     {
       "path": "chunks/wingsLightender-HTML5-Shipping.data.part.0011",
       "size": 3711480,
-      "sha256": "2043fed1c620486b2f8b59fd7936e190bda26ebf9524e7b02f428731a4c38d0e"
+      "sha256": "a7e3428d9fbce93f033f16ea5984a4758b945dd2ed7f4993833c96f3cf626678"
     }
   ],
   "packageDelivery": {
@@ -126,6 +126,6 @@
     "path": "wingsLightender-HTML5-Shipping.data",
     "manifest": "chunks/lightender-chunks.json",
     "sourceBytes": 44537762,
-    "sourceSha256": "e2d274af92599a0438ba8b191fc415c351f09ea69caffa593ca180a0b59aeea1"
+    "sourceSha256": "08e861dde82d50fc178f5159ca21703adfbac23bc83002337f4a119437a3cf58"
   }
 }

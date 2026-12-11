@@ -173,6 +173,6 @@ Module['FS_createPath']('/wingsLightender/Content', 'Paks', true, true);
   }
 
  }
- loadPackage({"files": [{"start": 0, "audio": 0, "end": 53, "filename": "/Manifest_NonUFSFiles_HTML5.txt"}, {"start": 53, "audio": 0, "end": 103, "filename": "/UE4CommandLine.txt"}, {"start": 103, "audio": 0, "end": 44537762, "filename": "/wingsLightender/Content/Paks/wingsLightender-HTML5.pak"}], "remote_package_size": 44537762, "package_uuid": "d1bcca80-cb9a-4015-9a29-8b194b2e112c"});
+ loadPackage({"files": [{"start": 0, "audio": 0, "end": 53, "filename": "/Manifest_NonUFSFiles_HTML5.txt"}, {"start": 53, "audio": 0, "end": 103, "filename": "/UE4CommandLine.txt"}, {"start": 103, "audio": 0, "end": 44537762, "filename": "/wingsLightender/Content/Paks/wingsLightender-HTML5.pak"}], "remote_package_size": 44537762, "package_uuid": "8f7abd00-24e0-497e-a84b-c18d6c51b7bd"});
 
 })();
