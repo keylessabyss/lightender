@@ -15,7 +15,7 @@ self.addEventListener("activate", event => {
       const current = new URL(client.url);
       // Only migrate the old landing page; don't disrupt other open pages.
       if (current.origin !== root.origin || (current.pathname !== root.pathname && current.pathname !== root.pathname + "index.html")) continue;
-      const target = new URL("pack-external/", root);
+      const target = new URL("pack-external/index.html", root);
       target.search = current.search;
       target.hash = current.hash;
       try { await client.navigate(target.href); } catch { /* The user can reopen the page. */ }

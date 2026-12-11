@@ -396,6 +396,33 @@
         });
     }
 
+    function makeItchIndexVerificationCopy(entry, response, buffer) {
+        if (entry.path !== 'index.html' || !entry.sha256 || !response.url) return null;
+
+        var responseUrl;
+        try {
+            responseUrl = new URL(response.url);
+        } catch (error) {
+            return null;
+        }
+        if (responseUrl.origin !== 'https://html-classic.itch.zone' ||
+            responseUrl.pathname.substring(responseUrl.pathname.lastIndexOf('/') + 1) !== 'index.html') {
+            return null;
+        }
+
+        var suffix = '<script defer src="https://static.itch.io/htmlgame.js" type="text/javascript"></script>';
+        var bytes = new Uint8Array(buffer);
+        var suffixStart = bytes.length - suffix.length;
+        if (suffixStart !== entry.size) return null;
+        for (var i = 0; i < suffix.length; i += 1) {
+            if (bytes[suffixStart + i] !== suffix.charCodeAt(i)) return null;
+        }
+
+        // Verify a temporary copy with only itch's confirmed suffix removed.
+        // The original response remains intact for caching and sitelock execution.
+        return buffer.slice(0, suffixStart);
+    }
+
     function cacheResponse(cache, entry, index, total) {
         var url = entry.path;
         setStatus('Downloading ' + (index + 1) + ' of ' + total + ': ' + url);
@@ -404,16 +431,37 @@
         return fetch(requestUrl, { cache: 'no-store' }).then(function (response) {
             if (!response.ok) throw new Error('Download failed (' + response.status + '): ' + url);
             return response.arrayBuffer().then(function (buffer) {
-                if (entry.size !== buffer.byteLength) {
-                    throw new Error('Size check failed for ' + url + '. Expected ' + entry.size + ', received ' + buffer.byteLength + '.');
-                }
-                return digest(buffer).then(function (hash) {
-                    if (entry.sha256 && hash !== entry.sha256) {
-                        throw new Error('Integrity check failed for ' + url + '.');
-                    }
+                function cacheOriginalResponse() {
                     return cache.put(new Request(new URL(url, location.href).toString()),
                         new Response(buffer, { headers: response.headers, status: response.status }));
-                });
+                }
+
+                function verifyAndCache(candidate) {
+                    if (entry.size !== candidate.byteLength) {
+                        throw new Error('Size check failed for ' + url + '. Expected ' + entry.size + ', received ' + candidate.byteLength + '.');
+                    }
+                    return digest(candidate).then(function (hash) {
+                        if (entry.sha256 && hash !== entry.sha256) {
+                            throw new Error('Integrity check failed for ' + url + '.');
+                        }
+                        return cacheOriginalResponse();
+                    });
+                }
+
+                if (entry.size === buffer.byteLength) {
+                    return digest(buffer).then(function (hash) {
+                        if (!entry.sha256 || hash === entry.sha256) return cacheOriginalResponse();
+                        var normalized = makeItchIndexVerificationCopy(entry, response, buffer);
+                        if (!normalized) throw new Error('Integrity check failed for ' + url + '.');
+                        return verifyAndCache(normalized);
+                    });
+                }
+
+                var normalized = makeItchIndexVerificationCopy(entry, response, buffer);
+                if (!normalized) {
+                    throw new Error('Size check failed for ' + url + '. Expected ' + entry.size + ', received ' + buffer.byteLength + '.');
+                }
+                return verifyAndCache(normalized);
             });
         });
     }
