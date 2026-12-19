@@ -1,8 +1,8 @@
 {
   "schema": "keyless-abyss.lightender-chunks/v1",
   "sourceFile": "wingsLightender-HTML5-Shipping.data",
-  "sourceBytes": 44537762,
-  "sourceSha256": "08e861dde82d50fc178f5159ca21703adfbac23bc83002337f4a119437a3cf58",
+  "sourceBytes": 47188114,
+  "sourceSha256": "a48868b89f320d7db987e80857ff29cf2d44d2aa8e79ba8e867a7d2285180b10",
   "chunkCount": 12,
   "chunks": [
     {
@@ -10,96 +10,96 @@
       "file": "wingsLightender-HTML5-Shipping.data.part.0000",
       "index": 0,
       "offset": 0,
-      "size": 3711481,
-      "sha256": "f8c87ee0dfe5cb1acef854bb2868a4930df26753e48e200c4e773965630c633e"
+      "size": 3932343,
+      "sha256": "443347313ca71faebd631a1d1b9f8df49ba20c80a5b482076806cf383e145848"
     },
     {
       "path": "chunks/wingsLightender-HTML5-Shipping.data.part.0001",
       "file": "wingsLightender-HTML5-Shipping.data.part.0001",
       "index": 1,
-      "offset": 3711481,
-      "size": 3711481,
-      "sha256": "3703840cf59b42d0eca74f93f9955ba578bd6aee5e819865ae36e85e2347e131"
+      "offset": 3932343,
+      "size": 3932343,
+      "sha256": "e40165463f33bf0286c06afaf270a3e7350e8e2dc2a3a395638ad67ba80385df"
     },
     {
       "path": "chunks/wingsLightender-HTML5-Shipping.data.part.0002",
       "file": "wingsLightender-HTML5-Shipping.data.part.0002",
       "index": 2,
-      "offset": 7422962,
-      "size": 3711480,
-      "sha256": "6ddc9e7310b8118c0bff58c701d109a73c777645b261d7e2a8f8521e3a0791ad"
+      "offset": 7864686,
+      "size": 3932343,
+      "sha256": "53d8b6bde947a186bcbc3bbe7abf0890903c06b83df8a77468a7fd6ecbb983ce"
     },
     {
       "path": "chunks/wingsLightender-HTML5-Shipping.data.part.0003",
       "file": "wingsLightender-HTML5-Shipping.data.part.0003",
       "index": 3,
-      "offset": 11134442,
-      "size": 3711480,
-      "sha256": "88bd4053f4ae04a1f0b6b67a52ea363c3a017963c3ab2204bbfcd02aac43c972"
+      "offset": 11797029,
+      "size": 3932343,
+      "sha256": "830f40a97998d9639b14ce2ece1fec352d9d80a57c61df7fd00dbd771275f032"
     },
     {
       "path": "chunks/wingsLightender-HTML5-Shipping.data.part.0004",
       "file": "wingsLightender-HTML5-Shipping.data.part.0004",
       "index": 4,
-      "offset": 14845922,
-      "size": 3711480,
-      "sha256": "c047f964921daba988c3564d705d17b6670b51c94a0d32eca223ea98db46c7e1"
+      "offset": 15729372,
+      "size": 3932343,
+      "sha256": "dab9f4062e9e7da146b800cd4b6dc2c4ccf9c9f71691b07a95c23843a01eb9a4"
     },
     {
       "path": "chunks/wingsLightender-HTML5-Shipping.data.part.0005",
       "file": "wingsLightender-HTML5-Shipping.data.part.0005",
       "index": 5,
-      "offset": 18557402,
-      "size": 3711480,
-      "sha256": "ec17ba274ef3fb0aece1aa24ade4d3fbe7a08dd3bf60f0335228787cbd71d4e0"
+      "offset": 19661715,
+      "size": 3932343,
+      "sha256": "8c17d9a7e3fc08b6e8b007c2792b9801c8cd19ca5951986b430cc3dd4202d42c"
     },
     {
       "path": "chunks/wingsLightender-HTML5-Shipping.data.part.0006",
       "file": "wingsLightender-HTML5-Shipping.data.part.0006",
       "index": 6,
-      "offset": 22268882,
-      "size": 3711480,
-      "sha256": "b72f3061d2536af0a2020e0f303e31a3673962f95b23d842acdedc707016b705"
+      "offset": 23594058,
+      "size": 3932343,
+      "sha256": "5eb19575178836eca60d5ce2ea1867d9c2de4e9d62926db7f43eaf405fd30577"
     },
     {
       "path": "chunks/wingsLightender-HTML5-Shipping.data.part.0007",
       "file": "wingsLightender-HTML5-Shipping.data.part.0007",
       "index": 7,
-      "offset": 25980362,
-      "size": 3711480,
-      "sha256": "4cb00af7497fbf6cec83ea8fdfe8ef9579f82361e2e411e1ab9bac4bdf80c60b"
+      "offset": 27526401,
+      "size": 3932343,
+      "sha256": "452c9642d4520413648021f08e3ea603073412c54a69a3957b55ab23f58ee314"
     },
     {
       "path": "chunks/wingsLightender-HTML5-Shipping.data.part.0008",
       "file": "wingsLightender-HTML5-Shipping.data.part.0008",
       "index": 8,
-      "offset": 29691842,
-      "size": 3711480,
-      "sha256": "70095a673b798014b146af34837714a7d1a0d7160a73f33535009b48e4301005"
+      "offset": 31458744,
+      "size": 3932343,
+      "sha256": "92b2ab21a019be5ea461178a4d7b71d60cbd6ee218135525cdd1086dc21fa474"
     },
     {
       "path": "chunks/wingsLightender-HTML5-Shipping.data.part.0009",
       "file": "wingsLightender-HTML5-Shipping.data.part.0009",
       "index": 9,
-      "offset": 33403322,
-      "size": 3711480,
-      "sha256": "591211ad7288045c907b2dd6f8e5cc8d04196a401cfbfdb8316d67b4b1792b8f"
+      "offset": 35391087,
+      "size": 3932343,
+      "sha256": "123b7b02b22b34e3c25c18f44984bc6d7d4b871984f32115aafb8e510a8f09c6"
     },
     {
       "path": "chunks/wingsLightender-HTML5-Shipping.data.part.0010",
       "file": "wingsLightender-HTML5-Shipping.data.part.0010",
       "index": 10,
-      "offset": 37114802,
-      "size": 3711480,
-      "sha256": "c778897885aa48f5a528f63a03ea978eb29a05af1e825417c355017dc5d0e2de"
+      "offset": 39323430,
+      "size": 3932342,
+      "sha256": "9f52cb41cf801c6fca5c3ba2728494b0681fdd431b0b3a8808ea3131d626d0d4"
     },
     {
       "path": "chunks/wingsLightender-HTML5-Shipping.data.part.0011",
       "file": "wingsLightender-HTML5-Shipping.data.part.0011",
       "index": 11,
-      "offset": 40826282,
-      "size": 3711480,
-      "sha256": "a7e3428d9fbce93f033f16ea5984a4758b945dd2ed7f4993833c96f3cf626678"
+      "offset": 43255772,
+      "size": 3932342,
+      "sha256": "c481b664529be5695459d7173d859a2b98f57b599f0bf6093b5a51a09634fed8"
     }
   ]
 }
